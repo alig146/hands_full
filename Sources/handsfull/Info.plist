@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>dev.handsfull.cli</string>
+    <key>CFBundleName</key>
+    <string>HandsFull</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>HandsFull changes Keynote slides when you swipe up or down.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>HandsFull tracks your hands on-device to control the Mac with gestures. Frames never leave this machine.</string>
+</dict>
+</plist>
